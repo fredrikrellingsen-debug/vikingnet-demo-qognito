@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Build Green</title>
+  <meta name="description" content="Kontakt Build Green på telefon 970 25 600 eller post@buildgreen.no. Besøksadresse Dr. Graaruds plass 3, 3080 Holmestrand.">
+  <meta name="theme-color" content="#004728">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <div class="wrap"><p>Forhåndsvisning utarbeidet for <strong>Build Green AS</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></p></div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="index.html" class="brand" aria-label="Build Green – forsiden">
+        <img src="images/logo-dark.svg" alt="Build Green" width="169" height="125" loading="eager" decoding="sync">
+      </a>
+      <nav class="desktop-nav" aria-label="Hovedmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-cta">
+        <a href="kontakt.html" class="btn btn-primary">Snakk med oss</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Meny">
+          <span class="menu-label">Meny</span>
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav wrap" aria-label="Mobilmeny" hidden>
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a href="kontakt.html" class="btn btn-primary">Snakk med oss</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Brødsmulesti">
+          <a href="index.html">Forside</a><span aria-hidden="true">/</span><span>Kontakt</span>
+        </nav>
+        <span class="eyebrow">Kontakt</span>
+        <h1>Vi tar gjerne en uforpliktende prat.</h1>
+        <p class="lead">Ønsker du å utforske produkter, diskutere prosjektbehov eller lære mer om hvordan du kan redusere klimaavtrykket i dine bygg? Ta kontakt med oss.</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="wrap contact-grid">
+        <form class="contact-form" id="demo-form" novalidate>
+          <h2>Send oss en melding</h2>
+          <p class="form-intro">Fortell kort om prosjektet eller spørsmålet ditt. Dette er en forhåndsvisning, så skjemaet sender ikke meldinger ennå.</p>
+          <div class="field">
+            <label for="navn">Navn *</label>
+            <input id="navn" name="navn" type="text" autocomplete="name" required placeholder="Fornavn og etternavn">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="epost">E-post *</label>
+              <input id="epost" name="epost" type="email" autocomplete="email" inputmode="email" required placeholder="navn@firma.no">
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon</label>
+              <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="Valgfritt">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tema">Tema</label>
+            <select id="tema" name="tema">
+              <option value="generell">Generell henvendelse</option>
+              <option value="materialer">Bærekraftige materialer</option>
+              <option value="radgivning">Rådgivning og prosjektering</option>
+              <option value="partnere">Partnere og produkter</option>
+              <option value="annet">Annet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="melding">Melding *</label>
+            <textarea id="melding" name="melding" required placeholder="Hva ønsker du å ta opp?"></textarea>
+          </div>
+          <div class="form-hp" hidden>
+            <label for="website_url">Nettsted</label>
+            <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-primary">Send melding</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <p class="form-note">Skjemaet er en del av denne forhåndsvisningen og er ikke koblet til e-post. Vil du nå oss direkte, ring <a href="tel:+4797025600">970 25 600</a> eller send en e-post til <a href="mailto:post@buildgreen.no">post@buildgreen.no</a>.</p>
+        </form>
+
+        <aside class="contact-aside" aria-label="Kontaktinformasjon">
+          <div class="contact-card">
+            <h2>Build Green AS</h2>
+            <ul class="contact-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+                <p><strong>Telefon</strong><a href="tel:+4797025600">970 25 600</a></p>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <p><strong>E-post</strong><a href="mailto:post@buildgreen.no">post@buildgreen.no</a></p>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <p><strong>Besøk oss</strong>Dr. Graaruds plass 3<br>3080 Holmestrand</p>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h5"/></svg>
+                <p><strong>Organisasjonsnummer</strong>936 260 411</p>
+              </li>
+            </ul>
+            <a class="map-link" href="https://maps.app.goo.gl/YSQnZ4JMqn5TMnKD8" target="_blank" rel="noopener">Se veibeskrivelse ↗</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Kontaktpersoner</h3>
+            <ul class="contact-list">
+              <li><p><strong>Per Steiran · Daglig leder</strong><a href="tel:+4795707186">+47 957 07 186</a> · <a href="mailto:per@buildgreen.no">per@buildgreen.no</a></p></li>
+              <li><p><strong>Tor-Henrik Rød · Byggmester</strong><a href="tel:+4797034200">+47 970 34 200</a> · <a href="mailto:tor-henrik@buildgreen.no">tor-henrik@buildgreen.no</a></p></li>
+              <li><p><strong>Benedikte H. Brekke · Produktansvarlig</strong><a href="tel:+4799198744">+47 991 98 744</a> · <a href="mailto:benedikte@buildgreen.no">benedikte@buildgreen.no</a></p></li>
+              <li><p><strong>Stein Joar Halvorsen · Seniorarkitekt</strong>Sosiale medier-ansvarlig</p></li>
+            </ul>
+            <p class="form-note">Se bilder og roller på <a href="om-oss.html">Om oss</a>.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Følg Build Green</h3>
+            <div class="social-row">
+              <a class="social-link" href="https://www.facebook.com/profile.php?id=61593057617838" target="_blank" rel="noopener">Facebook</a>
+              <a class="social-link" href="https://www.instagram.com/buildgreen.no" target="_blank" rel="noopener">Instagram</a>
+              <a class="social-link" href="https://www.linkedin.com/company/build-green-as/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo-white.svg" alt="Build Green" width="169" height="125" loading="lazy" decoding="async">
+        <p>Naturlige materialer. Sunnere bygg. Lavere klimaavtrykk.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/profile.php?id=61593057617838" aria-label="Build Green på Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V10H7.6v3h2.7v8h3.2Z"/></svg></a>
+          <a href="https://www.instagram.com/buildgreen.no" aria-label="Build Green på Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com/company/build-green-as/" aria-label="Build Green på LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8.5H3.6V21h2.9V8.5ZM5 7.2a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4ZM21 13.9c0-3.4-1.8-5-4.2-5-1.9 0-2.8 1.1-3.3 1.8V8.5H10.6V21h2.9v-6.7c0-1.8.8-2.6 2.2-2.6 1.3 0 2.4.8 2.4 2.7V21H21v-7.1Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Sider</h3>
+        <ul>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="tjenester.html">Tjenester</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="personvern.html">Personvern</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Tjenester</h3>
+        <ul>
+          <li><a href="tjenester.html#materialstrategier">Materialstrategier</a></li>
+          <li><a href="tjenester.html#biogene">Biogene løsninger</a></li>
+          <li><a href="tjenester.html#prosjektering">Prosjektering</a></li>
+          <li><a href="tjenester.html#dokumentasjon">Standarder og dokumentasjon</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Kontakt</h3>
+        <ul>
+          <li><a href="tel:+4797025600">970 25 600</a></li>
+          <li><a href="mailto:post@buildgreen.no">post@buildgreen.no</a></li>
+          <li><span>Dr. Graaruds plass 3</span></li>
+          <li><span>3080 Holmestrand</span></li>
+          <li><span>Org.nr. 936 260 411</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Build Green AS. Forhåndsvisning utarbeidet for Build Green AS.</span>
+      <a href="personvern.html">Personvernerklæring</a>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
