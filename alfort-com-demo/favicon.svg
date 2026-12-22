@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ALFORT">
+  <rect width="64" height="64" rx="12" fill="#0b1b3d"/>
+  <path d="M14 48 L28 14 H36 L50 48 H41.5 L38.6 40 H25.4 L22.5 48 Z M28 33 H36 L32 22.5 Z" fill="#ffffff"/>
+  <rect x="10" y="52" width="44" height="5" rx="2.5" fill="#ff9a2f"/>
+</svg>

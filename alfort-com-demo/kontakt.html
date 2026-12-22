@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt oss – ALFORT</title>
+  <meta name="description" content="Kontakt ALFORT: kundeservice@alfort.se, telefon +46 8 25 11 45. Alfort AB i Bromma og ALFORT &amp; CRONHOLM AS i Halden. Send en henvendelse via kontaktskjemaet.">
+  <meta name="theme-color" content="#0b1b3d">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <div class="wrap"><p>Forhåndsvisning utarbeidet for <strong>ALFORT</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="ALFORT – forsiden">
+        <img src="images/logo.svg" alt="ALFORT" width="107" height="28">
+        <span class="brand-text"><span class="brand-sub">Siden 1906</span></span>
+      </a>
+      <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="kontakt.html">Bli forhandler</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny">
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a class="btn btn-primary" href="kontakt.html">Bli forhandler</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="index.html">Hjem</a> / Kontakt</p>
+        <p class="eyebrow">Kontakt</p>
+        <h1>Ta kontakt med ALFORT</h1>
+        <p class="lead">Vil du bli forhandler, høre om sortimentet eller har spørsmål om leveranser? Send oss en melding eller ta direkte kontakt med kundeservice.</p>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-label="Kontaktskjema og kontaktinformasjon">
+      <div class="wrap contact-layout">
+        <div class="contact-form-card">
+          <h2>Send en henvendelse</h2>
+          <p class="form-note">Fortell kort hva det gjelder, så kommer vi tilbake til deg.</p>
+          <form data-demo-form novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="navn">Navn</label>
+                <input id="navn" name="navn" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="telefon">Telefon (valgfritt)</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="epost">E-post</label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="tema">Hva gjelder det?</label>
+                <select id="tema" name="tema" required>
+                  <option value="">Velg</option>
+                  <option>Bli forhandler</option>
+                  <option>Produkter og sortiment</option>
+                  <option>Logistikk og leveranse</option>
+                  <option>Butikkonsept</option>
+                  <option>Annet</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="melding">Melding</label>
+              <textarea id="melding" name="melding" rows="6" required placeholder="Beskriv kort hva du ønsker å ta opp."></textarea>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="website_url">Ikke fyll ut dette feltet</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-note">Dette er en forhåndsvisning av skjemaet på demosiden. Ingenting sendes eller lagres her – send e-post til <a href="mailto:kundeservice@alfort.se">kundeservice@alfort.se</a>.</p>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send henvendelse</button>
+            </div>
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite" tabindex="-1"></p>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="Kontaktinformasjon">
+          <h2>Direkte kontakt</h2>
+          <p>Kundeservice hjelper deg med spørsmål om produkter, sortiment og leveranser.</p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div>
+                <small>E-post</small>
+                <a href="mailto:kundeservice@alfort.se">kundeservice@alfort.se</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              </span>
+              <div>
+                <small>Kundeservice</small>
+                <a href="tel:+468251145">+46 8 25 11 45</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </span>
+              <div>
+                <small>Alfort AB</small>
+                <span>Box 110 43<br>161 11 Bromma, Sverige<br>Telefon 08-704 45 00<br>Org.nr 556027-8409</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>
+              </span>
+              <div>
+                <small>ALFORT &amp; CRONHOLM AS</small>
+                <span>c/o Sparebank 1 Forretningspartner Østlandet AS avd. Halden<br>Busterudgata 11<br>1776 Halden<br>Telefon +46 8 704 45 29<br>Org.nr 980 663 345</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="hjelp-tittel">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Før du kontakter oss</p>
+          <h2 id="hjelp-tittel">Kanskje svaret står her</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Hvordan blir jeg forhandler av ALFORT-produkter?</summary>
+            <div class="faq-answer">
+              <p>Send en henvendelse via skjemaet eller kontakt kundeservice på <a href="mailto:kundeservice@alfort.se">kundeservice@alfort.se</a>. Fortell hvilken type butikk dere driver, og hva dere er på jakt etter.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Hvilke varemerker fører ALFORT?</summary>
+            <div class="faq-answer">
+              <p>ALFORT utvikler, produserer og markedsfører varemerkene Arena, Konkret, Mäster, Nitor og Scandborst. I tillegg har vi egne merkevarer som QPT og Fixor by Nitor, og fører et bredt spekter av kjente leverandørmerker.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Hvor ofte leverer ALFORT?</summary>
+            <div class="faq-answer">
+              <p>ALFORT leverer daglig til rundt 2 000 forhandlere i hele Skandinavia, med i snitt 55 000 artikler per dag og 99,94 % korrekte ordre.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-tittel">
+      <div class="wrap cta-inner">
+        <div>
+          <h2 id="cta-tittel">Klar for å ta neste steg?</h2>
+          <p>Vi svarer gjerne på spørsmål om sortiment, levering og samarbeid.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-outline" href="tjenester.html">Se sortimentet</a>
+          <a class="btn btn-outline" href="index.html">Til forsiden</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="footer-brand-name">ALFORT<span class="footer-brand-sub">Siden 1906</span></span>
+          </div>
+          <p>ALFORT utvikler og distribuerer maleverktøy, kjemikalier og tilbehør til faghandelen i Skandinavia.</p>
+        </div>
+        <div>
+          <h3>Sider</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Tjenester</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sortiment</h3>
+          <ul class="footer-links">
+            <li><a href="tjenester.html#maleverktoy">Maleverktøy</a></li>
+            <li><a href="tjenester.html#kjemikalier">Kjemikalier</a></li>
+            <li><a href="tjenester.html#maskering">Maskering</a></li>
+            <li><a href="tjenester.html#logistikk">Logistikk</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Kontakt</h3>
+          <p><a href="mailto:kundeservice@alfort.se">kundeservice@alfort.se</a><br>Telefon +46 8 25 11 45</p>
+          <p>Alfort AB<br>Box 110 43<br>161 11 Bromma, Sverige</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ALFORT &amp; CRONHOLM AS · Org.nr 980 663 345</span>
+        <span>Demoside utarbeidet for ALFORT · <a href="personvern.html">Personvern</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
