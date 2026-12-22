@@ -23,7 +23,7 @@ Mappen `assets/curated/<vertikal>/` inneholder **152** kvalitetssikrede lokale b
 Før commit og publisering skal hele repoet passere streng deterministisk validering uten kritiske feil eller advarsler:
 
 ```bash
-python D:\Agenter\kundekontakt\scripts\validate_demos.py --root D:\Github\vikingnet-demo-qognito --strict
+python3 ../vikingnet-demofabrikk/scripts/validate_demos.py --root . --strict
 ```
 
 Kravene inkluderer:
