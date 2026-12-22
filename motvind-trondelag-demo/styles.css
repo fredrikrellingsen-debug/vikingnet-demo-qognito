@@ -1290,9 +1290,16 @@ strong {
   gap: 2rem;
 }
 
-@media (min-width: 760px) {
+@media (min-width: 600px) and (max-width: 899px) {
   .footer-grid {
-    grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
     gap: 2.2rem;
   }
 }
