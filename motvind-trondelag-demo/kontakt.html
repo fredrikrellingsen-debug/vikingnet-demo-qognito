@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt oss – Motvind Trøndelag</title>
+  <meta name="description" content="Kontakt Motvind Trøndelag på e-post karimereteandersen@gmail.com eller send en melding via skjemaet. Adresse: Buckhaugen 53, 7046 Trondheim.">
+  <meta name="theme-color" content="#163a2b">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <div class="wrap"><p>Forhåndsvisning utarbeidet for <strong>Motvind Trøndelag</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Motvind Trøndelag – forsiden">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="#163a2b"/>
+          <path d="M24 35V19" stroke="#f8f4ec" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 17V8M24 17l-7.5 4.5M24 17l7.5 4.5" stroke="#f8f4ec" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="24" cy="17" r="2.4" fill="#f8f4ec"/>
+          <path d="M10 11l28 26" stroke="#e6b27a" stroke-width="4.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Motvind Trøndelag</span>
+          <span class="brand-sub">For naturen, folk og lokaldemokratiet</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Vårt arbeid</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="kontakt.html">Ta kontakt</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny">
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Vårt arbeid</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a class="btn btn-primary" href="kontakt.html">Ta kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="index.html">Hjem</a> / Kontakt</p>
+        <p class="eyebrow">Kontakt</p>
+        <h1>Ta kontakt med Motvind Trøndelag</h1>
+        <p class="lead">Vil du vite mer om arbeidet, bidra lokalt eller melde en sak i din kommune? Send oss en melding eller ta direkte kontakt.</p>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-label="Kontaktskjema og kontaktinformasjon">
+      <div class="wrap contact-layout">
+        <div class="contact-form-card">
+          <h2>Send en melding</h2>
+          <p class="form-note">Fortell kort hva det gjelder, så kommer vi tilbake til deg.</p>
+          <form data-demo-form novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="navn">Navn</label>
+                <input id="navn" name="navn" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="telefon">Telefon (valgfritt)</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="epost">E-post</label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="tema">Hva gjelder det?</label>
+                <select id="tema" name="tema" required>
+                  <option value="">Velg</option>
+                  <option>Møte eller folkemøte</option>
+                  <option>Høringssvar eller debatt</option>
+                  <option>Arrangement eller markering</option>
+                  <option>Bli medlem</option>
+                  <option>Annet</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="melding">Melding</label>
+              <textarea id="melding" name="melding" rows="6" required placeholder="Beskriv kort hva du ønsker å ta opp."></textarea>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="website_url">Ikke fyll ut dette feltet</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-note">Dette er en forhåndsvisning av skjemaet på demosiden. Ingenting sendes eller lagres her – send e-post til <a href="mailto:karimereteandersen@gmail.com">karimereteandersen@gmail.com</a>.</p>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send melding</button>
+            </div>
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite" tabindex="-1"></p>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="Kontaktinformasjon">
+          <h2>Direkte kontakt</h2>
+          <p>Kontaktperson for regionlaget er leder Kari Merete Andersen.</p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div>
+                <small>E-post</small>
+                <a href="mailto:karimereteandersen@gmail.com">karimereteandersen@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </span>
+              <div>
+                <small>Adresse</small>
+                <span>c/o Kari Merete Andersen<br>Buckhaugen 53<br>7046 Trondheim</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg>
+              </span>
+              <div>
+                <small>Organisasjonsnummer</small>
+                <span>824 826 412</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+              </span>
+              <div>
+                <small>Nettsted</small>
+                <a href="https://www.motvind.org/">motvind.org</a>
+              </div>
+            </div>
+          </div>
+          <div class="note-box">
+            <p>Motvind Trøndelag er regionlaget for Motvind Norge. Motvind Norge sentralt kan nås på telefon 22 68 02 00, org.nr. 923 421 068.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta">
+      <div class="wrap cta-inner">
+        <div>
+          <h2 id="cta">Bli med i arbeidet</h2>
+          <p>Medlemskap tegnes hos Motvind Norge. Les mer om hva laget gjør, eller meld deg inn.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-aksent" href="https://www.motvind.org/bli-medlem">Bli medlem</a>
+          <a class="btn btn-ghost" href="tjenester.html">Vårt arbeid</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="23" fill="#24523d"/>
+              <path d="M24 35V19" stroke="#f8f4ec" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M24 17V8M24 17l-7.5 4.5M24 17l7.5 4.5" stroke="#f8f4ec" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="24" cy="17" r="2.4" fill="#f8f4ec"/>
+              <path d="M10 11l28 26" stroke="#e6b27a" stroke-width="4.2" stroke-linecap="round"/>
+            </svg>
+            <span class="footer-brand-name">Motvind Trøndelag<span class="footer-brand-sub">Regionlag under Motvind Norge</span></span>
+          </div>
+          <p>Vi samler folk som vil si nei til vindkraftutbygging som ødelegger natur og nærmiljø, og arbeider for naturen, folk og lokaldemokratiet i Trøndelag.</p>
+        </div>
+        <div>
+          <h3>Sider</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Vårt arbeid</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Engasjer deg</h3>
+          <ul class="footer-links">
+            <li><a href="tjenester.html#aarsmelding-2024">Status i sakene</a></li>
+            <li><a href="kontakt.html">Ta kontakt</a></li>
+            <li><a href="https://www.motvind.org/bli-medlem">Bli medlem av Motvind Norge</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Kontakt</h3>
+          <p>c/o Kari Merete Andersen<br>Buckhaugen 53<br>7046 Trondheim</p>
+          <p><a href="mailto:karimereteandersen@gmail.com">karimereteandersen@gmail.com</a></p>
+          <p>Org.nr. 824 826 412</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Motvind Trøndelag. Demoside utarbeidet som forhåndsvisning.</p>
+        <p>Bilder: Wikimedia Commons (CC BY-SA) – <a href="personvern.html#bildekilder">bildekilder og lisenser</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
