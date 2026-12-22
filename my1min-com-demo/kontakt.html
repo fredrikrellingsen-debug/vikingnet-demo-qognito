@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – My1Min Technologies AS</title>
+  <meta name="description" content="Ta kontakt med My1Min Technologies AS. Spørsmål om salg, support, betaling eller noe annet? Vi hjelper deg gjerne.">
+  <meta name="theme-color" content="#5b21b6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kontakt – My1Min Technologies AS">
+  <meta property="og:description" content="Spørsmål om salg, support, betaling eller noe annet? Vi hjelper deg gjerne.">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+
+  <div class="demo-strip" role="note">
+    <div class="wrap strip-inner">
+      <p>Forhåndsvisning utarbeidet for <strong>My1Min Technologies AS</strong>. Ønsker dere å gå videre med løsningen? <a href="kontakt.html">Ta kontakt</a></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="My1Min Technologies AS – til forsiden">
+        <img src="images/logo-dark.webp" alt="My1Min – Revealing Talent" width="1200" height="511">
+      </a>
+      <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="kontakt.html">Kom i gang</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="mobile-nav">
+      <nav aria-label="Mobilmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+        <a href="personvern.html">Personvern</a>
+      </nav>
+      <div class="mobile-cta"><a class="btn btn-primary" href="kontakt.html">Kom i gang</a></div>
+      <p class="mobile-contact"><a href="https://my1min.com/no">my1min.com</a></p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Kontakt</p>
+        <h1>Ta kontakt</h1>
+        <p class="lead">Har du spørsmål om salg, support, betaling eller noe annet? Vi hjelper deg gjerne.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="kontakt-tittel">
+      <div class="wrap contact-grid">
+        <div class="info-card">
+          <h2 id="kontakt-tittel">Kontaktinformasjon</h2>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Selskap</span>
+              <span class="info-value">My1Min Technologies AS</span>
+            </li>
+            <li>
+              <span class="info-label">Organisasjonsnummer</span>
+              <span class="info-value">830 852 832</span>
+            </li>
+            <li>
+              <span class="info-label">Nettsted</span>
+              <a href="https://my1min.com/no" target="_blank" rel="noopener">my1min.com</a>
+            </li>
+            <li>
+              <span class="info-label">Kontaktskjema</span>
+              <a href="https://my1min.com/no/ressurser" target="_blank" rel="noopener">Send melding via my1min.com</a>
+            </li>
+            <li>
+              <span class="info-label">Knut Øyvind Blystad-Dammen, CEO &amp; Co-Founder</span>
+              <a href="https://www.linkedin.com/in/blystaddammen" target="_blank" rel="noopener">LinkedIn-profil</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h2>Send en melding</h2>
+          <p>Fyll ut skjemaet, så viser vi hvordan en melding kan se ut på den ferdige nettsiden.</p>
+          <form id="kontakt-skjema">
+            <div class="field-row">
+              <div class="field">
+                <label for="navn">Navn <span class="required">*</span></label>
+                <input id="navn" name="navn" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="epost">E-post <span class="required">*</span></label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="tema">Tema <span class="required">*</span></label>
+                <select id="tema" name="tema" required>
+                  <option value="">Velg tema</option>
+                  <option value="salgs">Salg</option>
+                  <option value="support">Support</option>
+                  <option value="fakturering">Fakturering</option>
+                  <option value="generelt">Generelt</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="melding">Melding <span class="required">*</span></label>
+              <textarea id="melding" name="melding" rows="6" required></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="website_url">La dette feltet stå tomt</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="btn btn-primary btn-lg" type="submit">Send melding</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+          <p class="form-note">Dette er en demoside. Skjemaet er ikke koblet til en mottaker, og meldingen sendes ikke. Vil dere sende en ekte henvendelse, bruk kontaktskjemaet på my1min.com.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <div class="cta-inner">
+          <div>
+            <h2>Vil dere gå videre med denne løsningen?</h2>
+            <p>Denne demosiden er utarbeidet for My1Min Technologies AS som et forslag til ny nettside.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light btn-lg" href="tjenester.html">Se tjenestene</a>
+            <a class="btn btn-ghost-light btn-lg" href="index.html">Til forsiden</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img class="footer-logo" src="images/logo-light.svg" alt="My1Min" width="1200" height="512">
+        <p class="footer-tag">Én plattform. Bedre introduksjoner. Bedre ansettelser. My1Min kobler jobbsøkere og arbeidsgivere gjennom video, kompetanse og smart matching.</p>
+      </div>
+      <div>
+        <p class="footer-head">Sider</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="tjenester.html">Tjenester</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="personvern.html">Personvern</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-head">Kontakt</p>
+        <ul class="footer-links">
+          <li><a href="https://my1min.com/no" target="_blank" rel="noopener">my1min.com</a></li>
+          <li><a href="https://my1min.com/no/ressurser" target="_blank" rel="noopener">Kontaktskjema hos My1Min</a></li>
+          <li><a href="https://www.linkedin.com/in/blystaddammen" target="_blank" rel="noopener">LinkedIn – Knut Øyvind Blystad-Dammen</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-head">Selskap</p>
+        <p class="footer-company">My1Min Technologies AS<br>Org.nr. 830 852 832<br>Norge</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 My1Min Technologies AS. Demoside utarbeidet som forhåndsvisning.</p>
+      <p><a href="personvern.html">Personvern</a> · <a href="kontakt.html">Kontakt</a></p>
+    </div>
+  </footer>
+</body>
+</html>
