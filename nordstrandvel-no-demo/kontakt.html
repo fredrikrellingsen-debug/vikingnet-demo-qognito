@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt oss – Nordstrand Vel</title>
+  <meta name="description" content="Kontakt Nordstrand Vel på post@nordstrandvel.no, Nordstrandveien 30, 1163 Oslo. Spørsmål om Nordstrandhuset? Kontakt nhuset@nordstrandvel.no.">
+  <meta name="theme-color" content="#103e66">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500;1,6..72,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+
+  <div class="demo-strip" role="note">
+    <div class="wrap">
+      <p>Forhåndsvisning utarbeidet for <strong>Nordstrand Vel</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="index.html" class="brand" aria-label="Nordstrand Vel – forsiden">
+        <img src="images/nordstrand-vel-logo.webp" alt="Nordstrand Vel" width="600" height="192">
+      </a>
+      <nav class="desktop-nav" aria-label="Hovedmeny">
+        <a href="index.html">Forside</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-cta">
+        <a href="kontakt.html" class="btn btn-primary">Kontakt oss</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Meny">
+          <span class="menu-label">Meny</span>
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary">Kontakt oss</a>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Kontakt oss</p>
+        <h1>Ta kontakt med Nordstrand Vel</h1>
+        <p class="lead">Spørsmål om medlemskap, saker i nærmiljøet eller leie av Nordstrandhuset? Her finner du kontaktinformasjonen og et kontaktskjema.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div class="contact-cards">
+          <article class="contact-card">
+            <h2>Nordstrand Vel</h2>
+            <p><strong>E-post:</strong> <a href="mailto:post@nordstrandvel.no">post@nordstrandvel.no</a></p>
+            <p><strong>Postadresse:</strong><br>Nordstrandveien 30<br>1163 Oslo</p>
+            <p><strong>Org.nr:</strong> 982 942 918</p>
+          </article>
+          <article class="contact-card">
+            <h2>Nordstrandhuset</h2>
+            <p><strong>E-post:</strong> <a href="mailto:nhuset@nordstrandvel.no">nhuset@nordstrandvel.no</a></p>
+            <p><strong>Driftsleder:</strong> Pawel J Jablonski</p>
+            <p><strong>Mobil:</strong> <a href="tel:+4740760811">407 60 811</a></p>
+            <p>Nordstrandhuset ligger i Nordstrandveien 30.</p>
+          </article>
+          <article class="contact-card">
+            <h2>Skal du leie lokaler?</h2>
+            <p>Nordstrandhuset er et selskaps- og møtelokale for distriktets beboere og ideelle organisasjoner. Medlemmer av Nordstrand Vel får 15 % rabatt på leieprisene.</p>
+            <p><a href="tjenester.html#nordstrandhuset">Les mer om Nordstrandhuset</a></p>
+          </article>
+        </div>
+
+        <form id="demo-form" class="contact-form" novalidate>
+          <h2 style="margin-bottom: 1.25rem;">Send en henvendelse</h2>
+          <div class="form-row">
+            <div class="field">
+              <label for="navn">Navn *</label>
+              <input type="text" id="navn" name="navn" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="epost">E-post *</label>
+              <input type="email" id="epost" name="epost" autocomplete="email" inputmode="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="telefon">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field">
+              <label for="tema">Tema</label>
+              <select id="tema" name="tema">
+                <option value="">Velg tema</option>
+                <option value="medlemskap">Medlemskap</option>
+                <option value="nordstrandhuset">Nordstrandhuset og utleie</option>
+                <option value="trafikk">Trafikk og regulering</option>
+                <option value="bolig">Bolig og fortetting</option>
+                <option value="arrangementer">Arrangementer</option>
+                <option value="miljoprisen">Miljøprisen</option>
+                <option value="annet">Annet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="melding">Melding *</label>
+            <textarea id="melding" name="melding" rows="5" required></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="website_url">Nettsted</label>
+            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send henvendelse</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <p class="form-note">Dette skjemaet er en del av forhåndsvisningen. Ingenting sendes eller lagres – kontakt Nordstrand Vel direkte på <a href="mailto:post@nordstrandvel.no">post@nordstrandvel.no</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="images/nordstrand-vel-logo-lys.webp" alt="Nordstrand Vel" width="600" height="192" loading="eager" decoding="sync">
+        <p>Politisk nøytral velforening for Nordstrand. Stiftet 24. mars 1892.</p>
+      </div>
+      <div>
+        <h3>Sider</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="tjenester.html">Tjenester</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="personvern.html">Personvern</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <ul class="footer-contact">
+          <li><a href="mailto:post@nordstrandvel.no">post@nordstrandvel.no</a></li>
+          <li>Nordstrandveien 30<br>1163 Oslo</li>
+          <li>Org.nr 982 942 918</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> Nordstrand Vel · Forhåndsvisning av ny nettside utarbeidet for Nordstrand Vel.</p>
+      <p><a href="personvern.html">Personvern</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
