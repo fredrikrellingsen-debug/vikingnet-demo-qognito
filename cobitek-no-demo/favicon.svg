@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cobitek">
+  <rect width="64" height="64" rx="12" fill="#101820"/>
+  <path d="M42 18 H26 a8 8 0 0 0 -8 8 v12 a8 8 0 0 0 8 8 h16" fill="none" stroke="#3fb6e8" stroke-width="9" stroke-linecap="square"/>
+  <rect x="42" y="13.5" width="9" height="9" fill="#e8641a"/>
+</svg>
