@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Altivon | Få tilbud på fasadevask, vindusvask og inspeksjon</title>
+  <meta name="description" content="Kontakt Altivon i Oslo: ring +47 915 76 447, send e-post til mathias@altivon.no eller fyll ut skjemaet og få en fast pris etter gratis befaring.">
+  <meta name="theme-color" content="#0E1330">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <div class="wrap">Forhåndsvisning utarbeidet for <strong>Altivon</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Altivon – forsiden">
+        <img src="images/logo.webp" alt="Altivon" width="1200" height="292">
+      </a>
+      <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a class="nav-link" href="index.html">Forside</a>
+        <a class="nav-link" href="tjenester.html">Tjenester</a>
+        <a class="nav-link" href="om-oss.html">Om oss</a>
+        <a class="nav-link" href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="#skjema">Få tilbud</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny">
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a class="btn btn-primary" href="#skjema">Få tilbud</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Brødsmulesti">
+          <a href="index.html">Forside</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Kontakt</span>
+        </nav>
+        <div class="page-hero-grid">
+          <div>
+            <p class="eyebrow">Kontakt</p>
+            <h1>Få tilbud.</h1>
+            <p class="lead">Fortell oss litt om bygget. Det tar to minutter. Vi tar kontakt, ser på bygget og sender en fast pris. Gratis, og du forplikter deg ikke til noe.</p>
+            <p class="mt-16">Eller ring Mathias direkte:</p>
+            <p class="mt-16"><a class="btn btn-primary" href="tel:+4791576447">Ring 915 76 447</a></p>
+          </div>
+          <figure class="page-hero-media">
+            <img src="images/kontorbygg-drone.webp" alt="Drone vasker fasaden på et kontorbygg" width="1200" height="711" fetchpriority="high">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="contact-card" id="skjema">
+            <h2>Send en forespørsel</h2>
+            <p>Fyll ut det du vet, så tar vi kontakt innen én virkedag.</p>
+            <form data-demo-form novalidate>
+              <div class="form-grid">
+                <div class="field-row">
+                  <div class="field">
+                    <label for="navn">Navn</label>
+                    <input id="navn" name="navn" type="text" autocomplete="name" required>
+                  </div>
+                  <div class="field">
+                    <label for="firma">Borettslag eller firma <span class="optional">(valgfritt)</span></label>
+                    <input id="firma" name="firma" type="text" autocomplete="organization">
+                  </div>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="telefon">Telefon</label>
+                    <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel">
+                  </div>
+                  <div class="field">
+                    <label for="epost">E-post</label>
+                    <input id="epost" name="epost" type="email" autocomplete="email" required>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="tema">Hva gjelder det?</label>
+                  <select id="tema" name="tema" required>
+                    <option value="">Velg</option>
+                    <option>Fasadevask</option>
+                    <option>Vindusvask</option>
+                    <option>Takrens</option>
+                    <option>Solcellevask</option>
+                    <option>Inspeksjon og termografi</option>
+                    <option>Snø og is på tak</option>
+                    <option>Annet</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="melding">Melding</label>
+                  <textarea id="melding" name="melding" rows="5" required placeholder="Adresse til bygget, størrelse og hva du ønsker hjelp med."></textarea>
+                </div>
+                <div class="honeypot" aria-hidden="true">
+                  <label for="website_url">Ikke fyll ut dette feltet</label>
+                  <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+                </div>
+              </div>
+              <p class="form-note">Dette er en forhåndsvisning av skjemaet på demosiden. Ingenting sendes eller lagres her – ring 915 76 447 eller send e-post til <a href="mailto:mathias@altivon.no">mathias@altivon.no</a>.</p>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Send forespørsel</button>
+              </div>
+              <p class="form-feedback" data-form-feedback role="status" aria-live="polite" tabindex="-1"></p>
+            </form>
+            <div class="contact-hours">
+              <p><strong>Dette skjer etterpå:</strong> vi ringer eller sender en e-post innen én virkedag. Vi ser på bygget, på stedet eller med bilder, og du får en fast pris. Så bestemmer du.</p>
+              <p class="mt-16"><strong>Akutt snø eller is fra taket?</strong> Ikke vent på skjemaet. Ring oss med en gang på <a href="tel:+4791576447">915 76 447</a>.</p>
+            </div>
+          </div>
+
+          <aside class="contact-card" aria-label="Kontaktinformasjon">
+            <h2>Ring eller skriv</h2>
+            <p>Du snakker med Mathias Loe, daglig leder.</p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2c1.5 3 3.5 5 6.5 6.5l2-3 5 2v4c0 1-1 2-2 2C11 22 2 13 2 5c0-1 1-1 3-1z"/></svg></span>
+                <div>
+                  <small>Telefon</small>
+                  <a href="tel:+4791576447">+47 915 76 447</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+                <div>
+                  <small>E-post</small>
+                  <a href="mailto:mathias@altivon.no">mathias@altivon.no</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <div>
+                  <small>Besøk</small>
+                  <strong>Madserud allé 2, 0274 Oslo</strong>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>
+                <div>
+                  <small>Kontaktperson</small>
+                  <strong>Mathias Loe · Daglig leder</strong>
+                </div>
+              </div>
+            </div>
+            <div class="contact-hours">
+              <p><strong>Her tar vi oppdrag:</strong> vask og vintertjenester i Oslo og omegn, inntil cirka to timer unna. Inspeksjon og termografi i hele landet.</p>
+              <p class="mt-16">Lenger unna? Det tar vi også, med samme timepris pluss reise.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow eyebrow--light">Har du fått et annet tilbud?</p>
+          <h2>Send det til oss.</h2>
+          <p>Send det til oss, så ser vi om vi kan gjøre det bedre for samme jobb.</p>
+          <div class="cta-actions mt-24">
+            <a class="btn btn-primary" href="mailto:mathias@altivon.no">Send e-post</a>
+            <a class="btn btn-outline-light" href="tel:+4791576447">Ring 915 76 447</a>
+          </div>
+        </div>
+        <div class="cta-contact">
+          <span>Altivon · Dronekompaniet AS</span>
+          <span>Madserud allé 2, 0274 Oslo</span>
+          <span>Org.nr 937 206 879</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Altivon – forsiden">
+            <img src="images/logo-hvit.webp" alt="Altivon" width="1200" height="292">
+          </a>
+          <p>Vi tar vare på byggene utenfra. Vask og vintertjenester i Oslo og omegn, inspeksjon og termografi i hele landet.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Sider</h2>
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Tjenester</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Kontakt</h2>
+          <ul>
+            <li>Madserud allé 2, 0274 Oslo</li>
+            <li><a href="tel:+4791576447">+47 915 76 447</a></li>
+            <li><a href="mailto:mathias@altivon.no">mathias@altivon.no</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Selskap</h2>
+          <ul>
+            <li>Dronekompaniet AS (Altivon)</li>
+            <li>Org.nr 937 206 879</li>
+            <li><a href="https://www.linkedin.com/company/altivonas/" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Dronekompaniet AS (Altivon) · Org.nr 937 206 879</span>
+        <a href="personvern.html">Personvern og informasjonskapsler</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
