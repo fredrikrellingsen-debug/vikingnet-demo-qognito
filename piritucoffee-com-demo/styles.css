@@ -32,7 +32,6 @@ body {
   margin: 0 auto;
   min-width: 320px;
   max-width: 1920px;
-  overflow-x: clip;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
@@ -671,6 +670,19 @@ strong { font-weight: 700; }
   .split-media { max-width: 580px; }
   .award-grid { grid-template-columns: 1fr; }
   .award-badges { justify-content: flex-start; }
+}
+@media (max-width: 900px) {
+  .hero { padding: 2rem 0 2.2rem; }
+  .section { padding: 2.35rem 0; }
+  .award-band .wrap { padding: 2.35rem 0; }
+  .section-head { margin-bottom: 1.4rem; }
+  .section-foot { margin-top: 1.35rem; }
+  .coffee-card-media img, .step-card img { aspect-ratio: 16 / 10; }
+  .split-media img, .sub-media img { aspect-ratio: 4 / 3; }
+  .coffee-body, .step-body { padding: 1rem 1.05rem; }
+  .sub-card { padding: 1.5rem; gap: 1.5rem; }
+  .review-card { padding: 1.15rem; }
+  .site-footer { padding: 2.3rem 0 1.5rem; }
 }
 @media (max-width: 760px) {
   :root { --wrap: min(1120px, 100% - 2rem); }
