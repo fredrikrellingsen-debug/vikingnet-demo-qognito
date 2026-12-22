@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Autostyring AS i Arendal</title>
+  <meta name="description" content="Kontakt Autostyring AS: Bjornesveien 101, 4849 Arendal. Telefon +47 45 80 18 13, e-post hakon@autostyring.no. Send en henvendelse om automasjon, PLS, SRO eller IOT.">
+  <meta name="theme-color" content="#00003A">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <p>Forhåndsvisning utarbeidet for <strong>Autostyring AS</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Autostyring AS – forsiden">
+        <img src="images/logo-horizontal.webp" alt="Autostyring AS" width="1279" height="160" loading="eager" decoding="sync">
+      </a>
+      <nav class="desktop-nav" aria-label="Hovedmeny">
+        <a href="index.html" class="nav-link">Forside</a>
+        <a href="tjenester.html" class="nav-link">Tjenester</a>
+        <a href="om-oss.html" class="nav-link">Om oss</a>
+        <a href="kontakt.html" class="nav-link active" aria-current="page">Kontakt</a>
+      </nav>
+      <a href="kontakt.html" class="btn btn-gold header-cta">Ta kontakt</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny">
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="subpage-hero">
+      <div class="wrap">
+        <span class="eyebrow">Kontakt</span>
+        <h1>Ta kontakt med Autostyring AS</h1>
+        <p>Har dere spørsmål om automasjon, PLS, SRO, SD, IOT eller et pågående prosjekt? Ring, send e-post eller bruk skjemaet.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <div class="section-head">
+              <span class="eyebrow">Kontaktinformasjon</span>
+              <h2>Autostyring AS</h2>
+              <p>Holder til i Bjornesveien 101, 4849 Arendal.</p>
+            </div>
+            <div class="contact-cards">
+              <div class="contact-card">
+                <h3>Adresse</h3>
+                <p>Bjornesveien 101<br>4849 Arendal</p>
+              </div>
+              <div class="contact-card">
+                <h3>Telefon</h3>
+                <a href="tel:+4745801813">+47 45 80 18 13</a>
+              </div>
+              <div class="contact-card">
+                <h3>E-post</h3>
+                <a href="mailto:hakon@autostyring.no">hakon@autostyring.no</a>
+              </div>
+              <div class="contact-card">
+                <h3>Organisasjon</h3>
+                <p>Autostyring AS<br>Org.nr. 826 489 472</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h2>Send en henvendelse</h2>
+            <p class="form-intro">Fortell kort hva saken gjelder, så tar vi kontakt. Felt merket med * er påkrevd.</p>
+            <form data-demo-form data-company="Autostyring AS" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="navn">Navn *</label>
+                  <input id="navn" name="navn" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                  <label for="epost">E-post *</label>
+                  <input id="epost" name="epost" type="email" autocomplete="email" required>
+                </div>
+                <div class="form-field">
+                  <label for="telefon">Telefon</label>
+                  <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="tema">Tema</label>
+                  <select id="tema" name="tema">
+                    <option value="">Velg tema</option>
+                    <option value="automasjon">Automasjon og kontrollsystemer</option>
+                    <option value="samferdsel">Samferdsel og tunneler</option>
+                    <option value="olje">Olje og gass</option>
+                    <option value="iot">IOT-løsninger</option>
+                    <option value="tommer">Tømmervanning</option>
+                    <option value="fornybart">Fornybart</option>
+                    <option value="annet">Annet</option>
+                  </select>
+                </div>
+                <div class="form-field full">
+                  <label for="melding">Melding *</label>
+                  <textarea id="melding" name="melding" required></textarea>
+                </div>
+                <div class="hp-field" aria-hidden="true">
+                  <label for="website_url">Ikke fyll ut dette feltet</label>
+                  <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+                </div>
+              </div>
+              <p class="form-note">Dette skjemaet er en del av forhåndsvisningen og sender ikke e-post. For å komme i kontakt, ring <a href="tel:+4745801813" style="color:var(--navy);font-weight:600;">+47 45 80 18 13</a> eller send e-post til <a href="mailto:hakon@autostyring.no" style="color:var(--navy);font-weight:600;">hakon@autostyring.no</a>.</p>
+              <p style="margin-top:1rem;">
+                <button type="submit" class="btn btn-navy">Send henvendelse</button>
+              </p>
+              <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" style="padding-top:0;">
+      <div class="wrap" style="padding-top:clamp(2.75rem,6vw,4.75rem);">
+        <div class="cta-band">
+          <div>
+            <h2>Trenger dere bistand i et prosjekt?</h2>
+            <p>Autostyring kan bidra i engineering, prosjektering, programmering, testing og commissioning.</p>
+          </div>
+          <a href="tjenester.html" class="btn btn-gold">Se tjenestene</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-horizontal-footer.webp" alt="Autostyring AS" width="1000" height="125" loading="lazy" decoding="async">
+          <p>Automasjonstjenester innenfor samferdsel, infrastruktur og smarte næringsbygg – fra kontoret i Arendal.</p>
+        </div>
+        <div>
+          <h3>Sider</h3>
+          <div class="footer-links">
+            <a href="index.html">Forside</a>
+            <a href="tjenester.html">Tjenester</a>
+            <a href="om-oss.html">Om oss</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="personvern.html">Personvern</a>
+          </div>
+        </div>
+        <div>
+          <h3>Kontakt</h3>
+          <div class="footer-links">
+            <span>Bjornesveien 101, 4849 Arendal</span>
+            <a href="tel:+4745801813">+47 45 80 18 13</a>
+            <a href="mailto:hakon@autostyring.no">hakon@autostyring.no</a>
+            <span>Org.nr. 826 489 472</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Autostyring AS</span>
+        <span><a href="personvern.html">Personvernerklæring</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
