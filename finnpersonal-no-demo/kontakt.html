@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – FinnPersonal</title>
+  <meta name="description" content="Kontakt FinnPersonal på telefon 51 96 27 00 eller finn@finnpersonal.no. Besøksadresse Grenseveien 21, FOMO WORKS, 4313 Sandnes.">
+  <meta name="theme-color" content="#3C3541">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="page-kontakt">
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">Forhåndsvisning utarbeidet for <strong>FinnPersonal</strong>. <a href="kontakt.html">Ønsker dere å gå videre med løsningen?</a></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="FinnPersonal – forsiden">
+        <img src="images/logo.svg" alt="FinnPersonal" width="123" height="40">
+      </a>
+      <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a class="nav-link" href="index.html">Forside</a>
+        <a class="nav-link" href="tjenester.html">Tjenester</a>
+        <a class="nav-link" href="om-oss.html">Om oss</a>
+        <a class="nav-link active" href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <a class="btn btn-primary header-cta" href="kontakt.html">Ta kontakt</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny">
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a class="btn btn-primary" href="kontakt.html">Ta kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="wrap page-hero-grid">
+        <div class="page-hero-copy">
+          <p class="eyebrow">Kontakt</p>
+          <h1>Snakk med oss.</h1>
+          <p class="lead">Ring, send e-post eller bruk skjemaet under. Vi er tilgjengelige 07:30–22:00 på hverdager og 10:00–18:00 i helgene.</p>
+        </div>
+        <div class="page-hero-media">
+          <figure class="media-frame">
+            <img src="images/kandidatgjennomgang.webp" alt="Kolleger går gjennom kandidatnotater ved et skrivebord" width="960" height="641" loading="eager" fetchpriority="high" decoding="sync">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">FinnPersonal</p>
+          <h2>Kontaktinformasjon</h2>
+          <p class="lead">Vi holder til i Grenseveien 21 på Sandnes, i FOMO WORKS.</p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <h3>Besøk</h3>
+              <address>FinnPersonal<br>Grenseveien 21<br>FOMO WORKS<br>4313 Sandnes</address>
+            </div>
+            <div class="contact-card">
+              <h3>Ring</h3>
+              <ul class="contact-list">
+                <li><a href="tel:+4751962700">51 96 27 00</a> <span>sentralbord</span></li>
+                <li><a href="tel:+4751962702">51 96 27 02</a> <span>Finn-Einar Mæle</span></li>
+                <li><a href="tel:+4792684466">92 68 44 66</a> <span>mobil</span></li>
+              </ul>
+            </div>
+            <div class="contact-card">
+              <h3>E-post</h3>
+              <p><a href="mailto:finn@finnpersonal.no">finn@finnpersonal.no</a></p>
+              <p>Org.nr. 984 835 523</p>
+            </div>
+            <div class="contact-card">
+              <h3>Åpningstider</h3>
+              <p>Hverdager: 07:30–22:00<br>Lørdag og søndag: 10:00–18:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Send en henvendelse</h2>
+          <p class="form-note">Dette er en forhåndsvisning. Skjemaet sender ikke meldinger; bruk telefon eller e-post over. Les mer i <a href="personvern.html">personvernerklæringen</a>.</p>
+          <form data-demo-form data-company="FinnPersonal">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="navn">Navn</label>
+                <input id="navn" name="navn" type="text" autocomplete="name" required placeholder="Fornavn Etternavn">
+              </div>
+              <div class="form-field">
+                <label for="epost">E-post</label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required placeholder="navn@bedrift.no">
+              </div>
+              <div class="form-field">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="Valgfritt">
+              </div>
+              <div class="form-field">
+                <label for="tema">Tema</label>
+                <select id="tema" name="tema">
+                  <option>Rekruttering</option>
+                  <option>Konsulentutleie</option>
+                  <option>Management for hire</option>
+                  <option>Executive Search</option>
+                  <option>Annet</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label for="melding">Melding</label>
+                <textarea id="melding" name="melding" rows="5" required placeholder="Kort om behovet, ønsket tidspunkt og eventuelle spørsmål."></textarea>
+              </div>
+            </div>
+            <div class="hp-field" aria-hidden="true">
+              <label for="website_url">Nettside</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send henvendelse</button>
+            </div>
+            <div class="form-feedback" data-form-feedback role="status" aria-live="polite" tabindex="-1"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Finn oss</p>
+          <h2>Ledige stillinger og faglige oppdateringer.</h2>
+          <p class="lead">FinnPersonal publiserer ledige stillinger og oppdateringer på nettsiden og i sosiale kanaler.</p>
+        </div>
+        <div class="external-links">
+          <a class="btn btn-secondary" href="https://finnpersonal.no/" target="_blank" rel="noopener">finnpersonal.no</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/company/finnpersonal" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://www.facebook.com/FinnPersonal" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="FinnPersonal – forsiden">
+            <img src="images/logo-light.svg" alt="FinnPersonal" width="123" height="40" decoding="async">
+          </a>
+          <p>Rekruttering og konsulentutleie i Stavanger-regionen siden 2002.</p>
+        </div>
+        <div>
+          <h2 class="footer-title">Sider</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Tjenester</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Kontakt</h2>
+          <ul class="footer-contact">
+            <li>Grenseveien 21, FOMO WORKS<br>4313 Sandnes</li>
+            <li><a href="tel:+4751962700">51 96 27 00</a></li>
+            <li><a href="mailto:finn@finnpersonal.no">finn@finnpersonal.no</a></li>
+            <li>Org.nr. 984 835 523</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FinnPersonal</span>
+        <span><a href="personvern.html">Personvernerklæring</a> · <a href="https://finnpersonal.no/" target="_blank" rel="noopener">finnpersonal.no</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
