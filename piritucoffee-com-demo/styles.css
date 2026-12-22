@@ -570,7 +570,7 @@ strong { font-weight: 700; }
 
 /* Undersider */
 .subpage-hero { padding: clamp(2.4rem, 5vw, 3.8rem) 0 clamp(1.8rem, 3.5vw, 2.6rem); border-bottom: 1px solid var(--line); background: var(--surface); }
-.subpage-hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.2rem, 4.6vw, 3.5rem); letter-spacing: -0.02em; line-height: 1.04; margin-bottom: 0.9rem; }
+.subpage-hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.65rem, 7vw, 3.5rem); letter-spacing: -0.02em; line-height: 1.04; margin-bottom: 0.9rem; hyphens: auto; -webkit-hyphens: auto; }
 .subpage-hero p { color: var(--muted); max-width: 60ch; font-size: clamp(1rem, 1.4vw, 1.1rem); margin-bottom: 0; }
 .prose { max-width: 72ch; }
 .prose h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.5rem, 2.5vw, 2rem); margin-top: 2.2rem; }
