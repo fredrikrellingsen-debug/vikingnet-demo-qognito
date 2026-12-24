@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Devora AS</title>
+  <meta name="description" content="Kontakt Devora AS i Bergen: telefon 55 69 94 00, post@devora.no og support@devora.no. Postadresse Søråshøgda 240, 5235 Rådal. Org.nr 934 576 209.">
+  <meta name="theme-color" content="#4c4cff">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <p>Forhåndsvisning utarbeidet for <strong>Devora AS</strong>. Ønsker dere å gå videre med løsningen? <a href="kontakt.html">Ta kontakt</a>.</p>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="index.html" class="brand" aria-label="Devora – forsiden">
+        <img src="images/logo-devora.png" alt="Devora" width="640" height="150" loading="eager" decoding="sync">
+      </a>
+      <nav class="desktop-nav" aria-label="Hovedmeny">
+        <a href="index.html" class="nav-link">Forside</a>
+        <a href="tjenester.html" class="nav-link">Tjenester</a>
+        <a href="om-oss.html" class="nav-link">Om oss</a>
+        <a href="kontakt.html" class="nav-link" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-cta">
+        <a href="kontakt.html" class="btn btn-primary">Ta kontakt</a>
+      </div>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a href="kontakt.html" class="mobile-cta">Ta kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="kicker">Kontakt</span>
+        <h1>Hva kan vi hjelpe med?</h1>
+        <p class="page-hero-lead">Har du et nytt prosjekt, eller trenger du hjelp med en eksisterende løsning? Vi ser alltid frem til en hyggelig prat – enten du er eksisterende kunde, potensiell ny kunde, ny kollega, eller bare nysgjerrig på hva vi driver med.</p>
+      </div>
+    </section>
+
+    <section class="section section--white" style="padding-top:0;">
+      <div class="wrap contact-grid">
+        <div class="form-card">
+          <h2>Send oss en henvendelse</h2>
+          <p style="color:var(--muted);">Legg igjen kontaktinformasjonen din eller ring oss, så kontakter vi deg.</p>
+          <form data-demo-form novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="navn">Navn *</label>
+                <input id="navn" name="navn" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="epost">E-post *</label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="tema">Tema *</label>
+                <select id="tema" name="tema" required>
+                  <option value="">Velg tema</option>
+                  <option value="nettside">Nettside</option>
+                  <option value="nettbutikk">Nettbutikk</option>
+                  <option value="integrasjoner">Integrasjoner</option>
+                  <option value="drift">Drift og support</option>
+                  <option value="baerekraft">Bærekraft og grønn IT</option>
+                  <option value="radgivning">Rådgivning og strategi</option>
+                  <option value="annet">Annet</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="melding">Melding *</label>
+                <textarea id="melding" name="melding" required placeholder="Fortell kort hva du ønsker hjelp med."></textarea>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="website_url">Nettadresse</label>
+                <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+            <p class="form-note">Dette er en forhåndsvisning: skjemaet sender ikke inn eller lagrer noe. Vil du kontakte Devora nå, bruk telefon eller e-post.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <div style="margin-top:16px;">
+              <button type="submit" class="btn btn-primary">Send henvendelse</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="info-card" aria-labelledby="kontaktinfo-tittel">
+          <h2 id="kontaktinfo-tittel">Kontaktinformasjon</h2>
+          <p style="color:var(--muted);">Henvendelser for eksisterende kunder og support skal rettes direkte til support@devora.no.</p>
+          <div class="info-group">
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></svg></span>
+              <div>
+                <strong>Telefon</strong>
+                <a href="tel:+4755699400">55 69 94 00</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+              <div>
+                <strong>E-post</strong>
+                <a href="mailto:post@devora.no">post@devora.no</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2"/></svg></span>
+              <div>
+                <strong>Support</strong>
+                <a href="mailto:support@devora.no">support@devora.no</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <div>
+                <strong>Postadresse</strong>
+                <span class="verdi verdi--adresse">Søråshøgda 240<br>5235 Rådal</span>
+              </div>
+            </div>
+          </div>
+          <div class="info-divider"></div>
+          <h3 style="font-size:1.05rem;margin-bottom:8px;">Firmainformasjon</h3>
+          <ul class="info-list">
+            <li>Devora AS</li>
+            <li>Org.nr: 934 576 209</li>
+            <li>Nettsted: <a href="https://devora.no/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;color:var(--indigo-dark);font-weight:600;">devora.no</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="cta-wrap" style="padding-top:8px;">
+      <div class="wrap">
+        <section class="cta-band" aria-labelledby="cta-tittel">
+          <div>
+            <h2 id="cta-tittel">Planlegger du et nytt prosjekt?</h2>
+            <p>Ta en hyggelig prat med oss om hvordan vi kan hjelpe deg – eller ring oss direkte.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:+4755699400" class="btn btn-light">Ring 55 69 94 00</a>
+            <a href="mailto:post@devora.no" class="cta-phone">post@devora.no</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-devora-light.png" alt="Devora" width="640" height="150" loading="eager" decoding="sync">
+          <p>Devora AS utvikler, drifter og forvalter skreddersydde nettsider, integrert nettbutikk og IT-løsninger for bedrifter og organisasjoner.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Sider</h3>
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Tjenester</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Tjenester</h3>
+          <ul>
+            <li><a href="tjenester.html#webdesign">Webdesign</a></li>
+            <li><a href="tjenester.html#webutvikling">Webutvikling</a></li>
+            <li><a href="tjenester.html#nettbutikk">Nettbutikk</a></li>
+            <li><a href="tjenester.html#integrasjoner">Integrasjoner</a></li>
+            <li><a href="tjenester.html#drift">Drift og support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Kontakt</h3>
+          <p>Telefon: <a href="tel:+4755699400">55 69 94 00</a><br>E-post: <a href="mailto:post@devora.no">post@devora.no</a></p>
+          <p>Søråshøgda 240<br>5235 Rådal</p>
+          <p>Nettsted: <a href="https://devora.no/" target="_blank" rel="noopener">devora.no</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Devora AS · Org.nr 934 576 209</p>
+        <p><a href="personvern.html">Personvern</a> · Forhåndsvisning utarbeidet for Devora AS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
