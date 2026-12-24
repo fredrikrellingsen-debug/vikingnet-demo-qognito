@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt oss – Atillitum AS</title>
+  <meta name="description" content="Kontakt Atillitum AS på post@atillitum.no eller telefon 69 33 95 00. Besøksadresse Bjørnstadmyra 4, 1712 Grålum.">
+  <meta name="theme-color" content="#16170f">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/barlow-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hopp til hovedinnhold</a>
+  <div class="demo-strip" role="note">
+    <p>Forhåndsvisning utarbeidet for <strong>Atillitum AS</strong>. Ønsker dere å gå videre med løsningen? <a href="kontakt.html">Ta kontakt</a>.</p>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="index.html" class="brand" aria-label="Atillitum – forsiden">
+        <img src="images/logo-atillitum.png" alt="Atillitum" width="680" height="312">
+      </a>
+      <nav class="desktop-nav" aria-label="Hovedmeny">
+        <a href="index.html" class="nav-link">Forside</a>
+        <a href="tjenester.html" class="nav-link">Tjenester</a>
+        <a href="om-oss.html" class="nav-link">Om oss</a>
+        <a href="kontakt.html" class="nav-link" aria-current="page">Kontakt</a>
+      </nav>
+      <div class="header-cta">
+        <a href="kontakt.html" class="btn btn-primary">Kontakt oss</a>
+      </div>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Åpne meny">Meny <span aria-hidden="true">☰</span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <a href="index.html">Forside</a>
+      <a href="tjenester.html">Tjenester</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a href="personvern.html">Personvern</a>
+      <a href="kontakt.html" class="mobile-cta">Kontakt oss</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="index.html">Forside</a> / Kontakt</p>
+        <p class="eyebrow">Kontakt</p>
+        <h1>Kontakt oss</h1>
+        <p class="lead">Ta kontakt med Atillitum AS – vi hjelper deg med den rette løsningen.</p>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="info-card">
+            <h2>Kontaktinformasjon</h2>
+            <ul class="contact-list">
+              <li>E-post: <a href="mailto:post@atillitum.no">post@atillitum.no</a></li>
+              <li>Telefon: <a href="tel:+4769339500">69 33 95 00</a></li>
+              <li>Besøksadresse: Bjørnstadmyra 4, 1712 Grålum</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h2>Bedriftsinformasjon</h2>
+            <p>Atillitum AS</p>
+            <p>Organisasjonsnummer: 979 729 278</p>
+            <p>Daglig leder: Bjørn Reiersen</p>
+          </div>
+          <div class="info-card">
+            <h2>For forhandlere</h2>
+            <p>Er firmaet ikke registrert hos oss, fyll ut skjema eller søknad her – eller send en e-post til post@atillitum.no.</p>
+            <p>Eksisterende forhandlere som mangler brukernavn og passord kan ta kontakt på samme måte. Informasjon om innlogging sendes normalt innen samme arbeidsdag.</p>
+            <p><a href="tjenester.html#forhandlere">Les mer om forhandlerordningen</a></p>
+          </div>
+          <div class="callout">
+            Med et stort lager og kontor på Grålum i Sarpsborg kan vi levere på kort varsel og raskt finne løsningene på det du trenger.
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Send en henvendelse</h2>
+          <p class="form-intro">Fortell oss hva du trenger, så tar vi kontakt.</p>
+          <form data-demo-form novalidate>
+            <div class="field">
+              <label for="navn">Navn</label>
+              <input id="navn" name="navn" type="text" autocomplete="name" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="epost">E-post</label>
+                <input id="epost" name="epost" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+              </div>
+            </div>
+            <div class="field">
+              <label for="tema">Tema</label>
+              <select id="tema" name="tema" required>
+                <option value="">Velg tema</option>
+                <option value="generell">Generell henvendelse</option>
+                <option value="forhandler">Bli forhandler</option>
+                <option value="bestillingsportal">Tilgang til bestillingsportal</option>
+                <option value="stillas">Stillas og Systemprodukter</option>
+                <option value="dokumentasjon">Dokumentasjon</option>
+                <option value="annet">Annet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="melding">Melding</label>
+              <textarea id="melding" name="melding" required placeholder="Fortell kort hva du ønsker hjelp med."></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="website_url">Nettadresse</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-note">Dette er en forhåndsvisning: skjemaet sender ikke inn eller lagrer noe. Vil du kontakte Atillitum AS nå, bruk e-post eller telefon.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary">Send henvendelse</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-tittel">
+      <div class="wrap cta-inner">
+        <div>
+          <h2 id="cta-tittel">Vil du se hva vi kan levere?</h2>
+          <p>Se tjenestene og produktområdene våre – fra stiger og stillas til sikring og oppbevaring.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tjenester.html" class="btn btn-primary">Se tjenester</a>
+          <a href="om-oss.html" class="btn btn-secondary">Om Atillitum</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-atillitum-light.png" alt="Atillitum" width="680" height="312" loading="eager" decoding="async">
+          <p>Importør og distributør av stiger, stillas, trapper og sikringsutstyr. Etablert i 1998 – med lager og kontor på Grålum i Sarpsborg.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Sider</h3>
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="tjenester.html">Tjenester</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="personvern.html">Personvern</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Kontakt</h3>
+          <p>Atillitum AS<br>Bjørnstadmyra 4<br>1712 Grålum</p>
+          <ul>
+            <li><a href="mailto:post@atillitum.no">post@atillitum.no</a></li>
+            <li><a href="tel:+4769339500">69 33 95 00</a></li>
+          </ul>
+          <p>Org.nr 979 729 278</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Atillitum AS. Alle rettigheter forbeholdt.</p>
+        <p>Forhåndsvisning – ikke den offisielle nettsiden.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
