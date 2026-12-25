@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Crêpe de la Crêpe">
+  <rect width="64" height="64" rx="16" fill="#b01755"/>
+  <path d="M15 20h34L32 52 15 20Z" fill="#f7d9b0" stroke="#fff6ef" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M21 25h22" stroke="#8a4b2a" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="39" cy="15" r="5" fill="#fff6ef"/>
+</svg>
