@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="3D Stedet">
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <path d="M9 33c6-12 24-18 46-12-12-2-28 0-38 10-4 4-8 4-8 2Z" fill="#ff8c00"/>
+  <path d="M9 33c5 9 22 14 44 8-11 3-27 2-38-6-3-2-6-3-6-2Z" fill="#ff8c00" opacity=".55"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f5f5f3">3D</text>
+</svg>
